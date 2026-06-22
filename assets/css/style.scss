@@ -1,0 +1,8 @@
+---
+---
+@import "{{ site.theme }}";
+
+/* ヘッダーのボタン（View on GitHub / Download 等）を非表示 */
+.page-header .btn {
+  display: none;
+}
